@@ -43,6 +43,7 @@
 ### 🚀 最近发布
 
 <!-- releases:start -->
+- [clip-saver v0.7.2](https://github.com/skot-chen/clip-saver/releases/tag/v0.7.2) · 2026-11-26
 - [cat-clock v0.1.1](https://github.com/skot-chen/cat-clock/releases/tag/v0.1.1) · 2026-11-09
 - [OpenCodeCat v1.0.3](https://github.com/skot-chen/OpenCodeCat/releases/tag/v1.0.3) · 2026-10-26
 - [ticket-governance-demo v0.1.0](https://github.com/skot-chen/ticket-governance-demo/releases/tag/v0.1.0) · 2026-09-17

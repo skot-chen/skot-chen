@@ -96,7 +96,7 @@
 | 作品 | 介绍 | 技术 |
 |---|---|---|
 | [**Cat Clock**](https://skot-chen.github.io/cat-clock/) | 两只桌面猫，显示两个城市的时间，到点提醒通话 | Tauri · Rust · Win/Mac |
-| [**OpenCodeCat**](https://skot-chen.github.io/OpenCodeCat/) | 像素小猫，顺手看一眼 AI 用量 | Swift · Mac |
+| [**UsageCat**](https://skot-chen.github.io/UsageCat/) | 桌面像素小猫，顺手看一眼 AI 用量（Claude / Codex / OpenCode） | Swift · C# · Mac/Win |
 | [**modelscope-balance**](https://github.com/skot-chen/modelscope-balance) | 大模型 API 多 Key 负载均衡 | Go · Docker |
 | [**Daily Words**](https://skot-chen.github.io/daily-words/) | 背单词 + 默写 + 间隔复习 | JavaScript |
 | [**Daily Reading**](https://skot-chen.github.io/daily-reading/) | 英语听力和翻译练习：标记、跟读、回放、复习 | JavaScript · Python |
@@ -108,7 +108,7 @@
 <!-- releases:start -->
 - [clip-saver v0.7.3](https://github.com/skot-chen/clip-saver/releases/tag/v0.7.3) · 2026-11-27
 - [cat-clock v0.1.1](https://github.com/skot-chen/cat-clock/releases/tag/v0.1.1) · 2026-11-09
-- [OpenCodeCat v1.0.3](https://github.com/skot-chen/OpenCodeCat/releases/tag/v1.0.3) · 2026-10-26
+- [UsageCat v1.0.3](https://github.com/skot-chen/UsageCat/releases/tag/v1.0.3) · 2026-10-26
 - [ticket-governance-demo v0.1.0](https://github.com/skot-chen/ticket-governance-demo/releases/tag/v0.1.0) · 2026-09-17
 - [log-kb-lite v0.1.0](https://github.com/skot-chen/log-kb-lite/releases/tag/v0.1.0) · 2026-09-17
 <!-- releases:end -->

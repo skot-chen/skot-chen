@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/catmain.png" width="220" alt="a cream-and-white cat lying down" />
+  <img src="assets/catbanner.jpg" width="560" alt="a tabby cat with green headphones in front of glowing code screens" />
 </p>
 
 <h2 align="center">嗨，我是 skot 👋</h2>

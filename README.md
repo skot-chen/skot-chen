@@ -95,7 +95,7 @@
 
 | 作品 | 介绍 | 技术 |
 |---|---|---|
-| [**cat-clock**](https://github.com/skot-chen/cat-clock) | 两只桌面猫，显示两个城市的时间，到点提醒通话 | Tauri · Rust · Win/Mac |
+| [**Cat Clock**](https://skot-chen.github.io/cat-clock/) | 两只桌面猫，显示两个城市的时间，到点提醒通话 | Tauri · Rust · Win/Mac |
 | [**OpenCodeCat**](https://skot-chen.github.io/OpenCodeCat/) | 像素小猫，顺手看一眼 AI 用量 | Swift · Mac |
 | [**modelscope-balance**](https://github.com/skot-chen/modelscope-balance) | 大模型 API 多 Key 负载均衡 | Go · Docker |
 | [**Daily Words**](https://skot-chen.github.io/daily-words/) | 背单词 + 默写 + 间隔复习 | JavaScript |

@@ -60,9 +60,10 @@
 <td width="50%" valign="top">
 <a href="https://skot-chen.github.io/clip-saver/"><img src="assets/works/clip-saver.jpg" alt="ClipSaver：找到帖子里的视频并选择清晰度" /></a>
 <h4>ClipSaver</h4>
-贴一个 X / Threads 链接，找出帖子里所有视频、GIF 和图片，选好一键保存。<br/><br/>
+贴一个 X / Threads 链接，找出帖子里所有视频、GIF 和图片，选好一键保存。电脑版 + 手机网页版。<br/><br/>
 <img src="https://img.shields.io/badge/Python-e8f5e9?style=flat-square&logo=python&logoColor=2ea44f" alt="Python" />
-<img src="https://img.shields.io/badge/Windows_·_macOS-e8f5e9?style=flat-square" alt="Windows, macOS" />
+<img src="https://img.shields.io/badge/Windows_·_macOS_·_Phone-e8f5e9?style=flat-square" alt="Windows, macOS, phone" />
+<img src="https://img.shields.io/badge/Cloudflare_Workers-e8f5e9?style=flat-square&logo=cloudflare&logoColor=2ea44f" alt="Cloudflare Workers" />
 <img src="https://img.shields.io/badge/GitHub_Actions-e8f5e9?style=flat-square&logo=githubactions&logoColor=2ea44f" alt="GitHub Actions" /><br/><br/>
 <a href="https://skot-chen.github.io/clip-saver/"><img src="https://img.shields.io/badge/下载-2ea44f?style=for-the-badge" alt="下载" /></a>
 </td>

@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/作品-13_个-2ea44f?style=flat-square" alt="13 个作品" />
-  <img src="https://img.shields.io/badge/打开就能用-8_个-2ea44f?style=flat-square" alt="8 个打开就能用" />
+  <img src="https://img.shields.io/badge/打开就能用-9_个-2ea44f?style=flat-square" alt="9 个打开就能用" />
   <img src="https://img.shields.io/badge/平台-Web_·_Windows_·_macOS-2ea44f?style=flat-square" alt="Web, Windows, macOS" />
 </p>
 
@@ -29,13 +29,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://skot-chen.github.io/ops-desk/"><img src="assets/works/ops-desk.png" alt="运维工作台：问题类别按周的 3D 趋势图" /></a>
+<a href="https://skot-chen.github.io/ops-desk/demo/"><img src="assets/works/ops-desk.png" alt="运维工作台：问题类别按周的 3D 趋势图" /></a>
 <h4>运维工作台 · Ops Desk</h4>
 导入工单台账，自动出日报 / 周报 / 月报、3D 趋势看板、未闭环跟进和告警预警；还能查处理方法、整理文档、带教新人。<br/><br/>
 <img src="https://img.shields.io/badge/JavaScript-e8f5e9?style=flat-square&logo=javascript&logoColor=2ea44f" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Canvas_3D-e8f5e9?style=flat-square" alt="Canvas 3D" />
 <img src="https://img.shields.io/badge/数据只在浏览器里-e8f5e9?style=flat-square" alt="数据只在浏览器里" /><br/><br/>
-<a href="https://skot-chen.github.io/ops-desk/"><img src="https://img.shields.io/badge/在线演示_(需密码)-2ea44f?style=for-the-badge" alt="在线演示（需密码）" /></a>
+<a href="https://skot-chen.github.io/ops-desk/demo/"><img src="https://img.shields.io/badge/在线演示-2ea44f?style=for-the-badge" alt="在线演示" /></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://skot-chen.github.io/log-kb-lite/"><img src="assets/works/log-kb-lite.png" alt="日志分析工具：分类统计和逐条验收" /></a>

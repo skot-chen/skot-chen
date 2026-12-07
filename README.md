@@ -38,9 +38,9 @@
 <a href="https://skot-chen.github.io/ops-desk/demo/"><img src="https://img.shields.io/badge/在线演示-2ea44f?style=for-the-badge" alt="在线演示" /></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://skot-chen.github.io/log-kb-lite/"><img src="assets/works/log-kb-lite.png" alt="日志分析工具：分类统计和逐条验收" /></a>
+<a href="https://skot-chen.github.io/log-kb-lite/"><img src="assets/works/log-kb-lite.png" alt="日志分析工具：自动结论和错误突增时间线" /></a>
 <h4>日志分析 · log-kb-lite</h4>
-导入知识库和日志，按关键字自动归类，逐条验收后导出 CSV。数据不离开浏览器。<br/><br/>
+几万行日志自动归成十几组相似问题，画出时间线并标出错误突增时段，给出结论和知识库处理建议。数据不离开浏览器。<br/><br/>
 <img src="https://img.shields.io/badge/Python-e8f5e9?style=flat-square&logo=python&logoColor=2ea44f" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-e8f5e9?style=flat-square&logo=javascript&logoColor=2ea44f" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Docker-e8f5e9?style=flat-square&logo=docker&logoColor=2ea44f" alt="Docker" /><br/><br/>

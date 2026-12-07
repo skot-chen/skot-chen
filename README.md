@@ -14,6 +14,7 @@
 
 <p align="center">
   <samp>
+    <a href="https://skot-chen.github.io"><b>作品集网站</b></a> ·
     <a href="#-精选作品">精选作品</a> ·
     <a href="#-更多作品">更多作品</a> ·
     <a href="https://kuake.qzz.io">blog</a> ·
@@ -87,6 +88,8 @@
 </td>
 </tr>
 </table>
+
+<p align="center"><a href="https://skot-chen.github.io"><img src="https://img.shields.io/badge/查看完整作品集-skot--chen.github.io-2ea44f?style=for-the-badge" alt="查看完整作品集" /></a></p>
 
 ### 🟢 更多作品
 

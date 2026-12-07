@@ -106,10 +106,10 @@
 ### 🚀 最近发布
 
 <!-- releases:start -->
+- [clip-saver v0.8.1](https://github.com/skot-chen/clip-saver/releases/tag/v0.8.1) · 2026-12-07
 - [UsageCat v1.2.0](https://github.com/skot-chen/UsageCat/releases/tag/v1.2.0) · 2026-12-07
 - [ticket-governance-demo v0.2.1](https://github.com/skot-chen/ticket-governance-demo/releases/tag/v0.2.1) · 2026-12-07
 - [log-kb-lite v0.2.1](https://github.com/skot-chen/log-kb-lite/releases/tag/v0.2.1) · 2026-12-07
-- [clip-saver v0.7.3](https://github.com/skot-chen/clip-saver/releases/tag/v0.7.3) · 2026-11-27
 - [cat-clock v0.1.1](https://github.com/skot-chen/cat-clock/releases/tag/v0.1.1) · 2026-11-09
 <!-- releases:end -->
 
